@@ -1,0 +1,17 @@
+streamlit
+psycopg2-binary
+requests
+pandas
+fastapi
+uvicorn[standard]
+psycopg2-binary
+boto3
+requests
+polars
+mlflow
+pandas
+lightgbm
+apscheduler
+xgboost
+tensorflow
+prophet
